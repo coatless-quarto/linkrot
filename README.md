@@ -1,4 +1,4 @@
-# linkrot <img src="docs/linkrot-animated-logo.svg" align ="right" alt="" width ="150"/>
+# linkrot <picture><source media="(prefers-color-scheme: dark)" srcset="docs/linkrot-animated-logo-dark.svg"><img src="docs/linkrot-animated-logo.svg" align ="right" alt="" width ="150"/></picture>
 
 A Quarto extension that automatically checks for broken external links in your documents during rendering.
 
